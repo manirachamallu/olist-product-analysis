@@ -1,0 +1,4 @@
+data/
+*.csv
+!dashboard_data/*.csv
+.DS_Store
